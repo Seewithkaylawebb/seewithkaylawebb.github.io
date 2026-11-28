@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#150b26">
+<title>See With Kayla Webb</title>
+<meta name="description" content="See With Kayla Webb: spiritual readings, tarot, dream interpretation and virtual spiritual consultations. Clarity for Your Journey.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Layout concept: plum night-sky hero and page headers over ivory content bands, gold hairline frames, moon-phase dividers. */
+:root{
+  --plum-950:#150b26;
+  --plum-900:#1e1036;
+  --purple-700:#4a1f7a;
+  --purple-600:#5e2f95;
+  --lavender-300:#cdbfe6;
+  --lavender-100:#ece5f6;
+  --gold-500:#c9a24a;
+  --gold-300:#e8cc86;
+  --gold-700:#8a6a1f;
+  --ivory:#fbf7ee;
+  --cream:#f3ead9;
+  --ink:#2a1a40;
+  --muted:#5f5073;
+  --line:#dcccae;
+  --ok:#2f6b4a;
+  --font-display:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;
+  --font-body:"Jost","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--ivory);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--plum-950)}
+/* full-bleed bands: cancel the body gutter, re-apply on .wrap */
+.band{margin-left:calc(-1 * max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1 * max(16px,env(safe-area-inset-right,0px)));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+.narrow{max-width:760px;margin:0 auto}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.12;margin:0;text-wrap:balance;color:var(--purple-700)}
+h1{font-size:clamp(2.4rem,6vw,4.2rem)}
+h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+h3{font-size:1.55rem}
+p{margin:0 0 1em}
+a{color:var(--purple-600)}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-700);font-weight:500;margin:0 0 .8rem}
+.on-dark .eyebrow{color:var(--gold-300)}
+.on-dark h1,.on-dark h2,.on-dark h3{color:var(--ivory)}
+.on-dark p{color:#e6dcf3}
+:focus-visible{outline:3px solid var(--gold-500);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold-300);color:var(--plum-950);padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px;top:calc(8px + env(safe-area-inset-top,0px))}
+
+/* header */
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--plum-950);border-bottom:1px solid rgba(201,162,74,.45)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:10px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ivory)}
+.logo svg{width:42px;height:42px;flex:none}
+.logo .w1{display:block;font-size:.62rem;letter-spacing:.42em;color:var(--gold-300);font-weight:500;line-height:1.2}
+.logo .w2{display:block;font-family:var(--font-display);font-size:1.45rem;letter-spacing:.14em;font-weight:600;line-height:1.05}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{color:#ece3f7;text-decoration:none;font-size:.9rem;padding:.5rem .7rem;border-radius:6px;letter-spacing:.03em}
+.nav a:hover{color:var(--gold-300)}
+.nav a[aria-current="page"]{color:var(--gold-300);box-shadow:inset 0 -2px 0 var(--gold-500);border-radius:0}
+.nav a.nav-book{background:linear-gradient(180deg,var(--gold-300),var(--gold-500));color:var(--plum-950);font-weight:600;border-radius:999px;padding:.5rem 1.05rem;margin-left:6px;box-shadow:none}
+.menu-btn{display:none;background:none;border:1px solid var(--gold-500);color:var(--gold-300);border-radius:8px;padding:.45rem .8rem;font:inherit;font-size:.9rem;cursor:pointer}
+@media (max-width:1040px){
+  .menu-btn{display:inline-block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:var(--plum-950);padding:10px max(16px,env(safe-area-inset-left,0px)) 18px;border-bottom:1px solid var(--gold-500)}
+  .nav.open{display:flex}
+  .nav a{padding:.8rem .4rem;border-bottom:1px solid rgba(255,255,255,.08);font-size:1rem}
+  .nav a[aria-current="page"]{box-shadow:none}
+  .nav a.nav-book{margin:10px 0 0;text-align:center}
+}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:inherit;font-weight:600;font-size:.95rem;letter-spacing:.04em;text-decoration:none;border-radius:999px;padding:.8rem 1.6rem;cursor:pointer;border:1.5px solid transparent;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-300),var(--gold-500));color:var(--plum-950);box-shadow:0 6px 18px rgba(201,162,74,.28)}
+.btn-ghost{border-color:var(--gold-500);color:var(--gold-300);background:transparent}
+.btn-ghost:hover{background:rgba(201,162,74,.12)}
+.btn-purple{background:var(--purple-700);color:var(--ivory)}
+.btn-purple:hover{background:var(--purple-600)}
+.btn-line{border-color:var(--purple-600);color:var(--purple-700);background:transparent}
+.btn-line:hover{background:var(--lavender-100)}
+.btn-sm{padding:.55rem 1.1rem;font-size:.88rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 75% 20%,#3a1a66 0%,var(--plum-900) 50%,var(--plum-950) 100%);padding-block:clamp(64px,10vw,120px) clamp(80px,12vw,150px)}
+.hero svg.scene{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:2}
+.hero-copy{max-width:620px}
+.hero h1{color:var(--ivory);letter-spacing:.04em;margin-bottom:.35em}
+.hero .sub{font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,3.2vw,2.1rem);color:var(--gold-300);margin:0 0 1.2rem}
+.hero p.lead{font-size:1.08rem;color:#e6dcf3;max-width:52ch;margin-bottom:1.8rem}
+@media (max-width:720px){.hero .moon-g{opacity:.45}}
+.twinkle{animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.float{animation:fl 9s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* page header */
+.page-head{position:relative;overflow:hidden;background:radial-gradient(100% 140% at 80% 0%,#3a1a66 0%,var(--plum-900) 55%,var(--plum-950) 100%);padding-block:clamp(48px,7vw,84px)}
+.page-head svg.stars{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
+.page-head .wrap{position:relative}
+.page-head p{max-width:60ch;font-size:1.08rem;margin:.9rem 0 0}
+
+/* sections */
+section.s{padding-block:clamp(56px,8vw,96px)}
+.s-cream{background:var(--cream)}
+.s-plum{background:linear-gradient(180deg,var(--plum-900),var(--plum-950))}
+.sec-head{max-width:680px;margin:0 auto clamp(28px,4vw,48px);text-align:center}
+.sec-head p{color:var(--muted)}
+.divider{display:flex;justify-content:center;align-items:center;gap:14px;padding-block:6px;color:var(--gold-500)}
+.divider svg{width:22px;height:22px}
+.divider::before,.divider::after{content:"";height:1px;width:min(120px,18vw);background:linear-gradient(90deg,transparent,var(--gold-500))}
+.divider::after{transform:scaleX(-1)}
+
+/* cards */
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr))}
+.card{position:relative;display:flex;flex-direction:column;gap:.7rem;background:#fffdf8;border:1px solid var(--line);border-radius:14px;padding:28px 26px 24px;box-shadow:0 10px 30px rgba(42,26,64,.07);min-width:0}
+.card::after{content:"";position:absolute;inset:6px;border:1px solid rgba(201,162,74,.4);border-radius:9px;pointer-events:none}
+.card .ico{width:34px;height:34px;color:var(--gold-700)}
+.card h3{font-size:1.45rem}
+.card p{color:var(--muted);margin:0;flex:1}
+.card .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:.6rem;position:relative;z-index:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:.2rem 0 0;font-size:.9rem;color:var(--ink)}
+.meta div{display:flex;gap:.4rem}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0;font-weight:500}
+.ph{background:var(--lavender-100);border-radius:4px;padding:0 .3em}
+.card.featured{border-color:var(--gold-500);box-shadow:0 14px 40px rgba(94,47,149,.18)}
+.tag{align-self:flex-start;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;background:var(--plum-900);color:var(--gold-300);border-radius:999px;padding:.2rem .8rem}
+ul.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+ul.ticks li{position:relative;padding-left:1.7rem;color:var(--ink)}
+ul.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:.7rem;height:.7rem;background:var(--gold-500);transform:rotate(45deg) scale(.8);border-radius:2px}
+
+/* split */
+.split{display:grid;gap:clamp(24px,5vw,64px);grid-template-columns:1fr 1fr;align-items:center}
+.split>*{min-width:0}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+.photo-frame{position:relative;aspect-ratio:4/5;max-width:100%;width:100%;max-height:560px;border-radius:200px 200px 14px 14px;overflow:hidden;background:linear-gradient(180deg,var(--plum-900),var(--purple-700));border:1px solid var(--gold-500);box-shadow:0 0 0 8px var(--ivory),0 0 0 9px var(--gold-500)}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-frame .ph-msg{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:10px;color:var(--gold-300);text-align:center;padding:24px;font-size:.95rem}
+.photo-frame .ph-msg svg{width:56px;height:56px}
+
+.why{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.why div{padding:22px 18px;border:1px solid rgba(201,162,74,.5);border-radius:12px;text-align:center;min-width:0}
+.why svg{width:30px;height:30px;color:var(--gold-300);margin-bottom:8px}
+.why p{margin:0;color:#f1e9fb;font-size:1rem}
+
+.cta{text-align:center}
+.cta p{color:var(--muted);max-width:56ch;margin-inline:auto}
+.cta .btn-row{justify-content:center;margin-top:1.4rem}
+
+/* notices */
+.notice{border:1px solid var(--gold-500);background:#fff8e6;border-radius:12px;padding:16px 20px;color:var(--ink);font-size:.98rem}
+.notice strong{color:var(--purple-700)}
+.draft{background:var(--lavender-100);border-left:4px solid var(--purple-600);padding:14px 18px;border-radius:0 10px 10px 0;margin-bottom:28px;font-size:.95rem}
+
+/* booking */
+.book-grid{display:grid;gap:32px;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start}
+@media (max-width:900px){.book-grid{grid-template-columns:1fr}}
+form .field{display:grid;gap:6px;margin-bottom:18px;min-width:0}
+label,.lab{font-weight:500;font-size:.95rem;color:var(--ink)}
+.req{color:var(--purple-600)}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;font:inherit;color:var(--ink);background:#fffdf8;border:1.5px solid #bfae8c;border-radius:10px;padding:.75rem .9rem;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold-500);outline-offset:1px;border-color:var(--purple-600)}
+.err{color:#9b1c3a;font-size:.88rem;min-height:1.2em}
+.hint{font-size:.88rem;color:var(--muted)}
+.fieldset{border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 22px;background:#fffdf8;min-width:0}
+.fieldset legend{font-family:var(--font-display);font-size:1.35rem;color:var(--purple-700);padding:0 8px;font-weight:600}
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cal-head strong{font-family:var(--font-display);font-size:1.3rem;color:var(--purple-700)}
+.cal-nav{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-500);background:transparent;color:var(--purple-700);font-size:1.1rem;cursor:pointer}
+.cal-nav:disabled{opacity:.3;cursor:not-allowed}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.cal .dow{text-align:center;font-size:.75rem;letter-spacing:.08em;color:var(--muted);padding:4px 0}
+.cal button,.cal .blank{aspect-ratio:1;min-height:40px;border-radius:10px;font:inherit;font-size:.95rem}
+.cal button{border:1px solid transparent;background:var(--lavender-100);color:var(--ink);cursor:pointer;font-weight:500}
+.cal button:hover:not(:disabled){border-color:var(--gold-500)}
+.cal button:disabled{background:transparent;color:#a99bb9;cursor:not-allowed;font-weight:400}
+.cal button[aria-pressed=true]{background:var(--purple-700);color:var(--ivory);border-color:var(--gold-500)}
+.slots{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.slots button{font:inherit;font-weight:500;padding:.6rem 1.1rem;border-radius:999px;border:1.5px solid var(--purple-600);background:transparent;color:var(--purple-700);cursor:pointer;min-height:44px}
+.slots button[aria-pressed=true]{background:var(--purple-700);color:var(--ivory);border-color:var(--gold-500)}
+.checkline{display:flex;gap:12px;align-items:flex-start}
+.checkline input{width:22px;height:22px;margin-top:3px;accent-color:var(--purple-700);flex:none}
+.aside{position:sticky;top:calc(96px + env(safe-area-inset-top,0px));background:var(--plum-900);color:#e6dcf3;border-radius:14px;padding:26px;border:1px solid var(--gold-500)}
+.aside h3{color:var(--ivory);margin-bottom:.6rem}
+.aside ol{padding-left:1.2rem;margin:0 0 1rem;display:grid;gap:.5rem}
+.aside .notice{background:rgba(232,204,134,.12);color:#f4ecff;border-color:rgba(232,204,134,.6)}
+.aside .notice strong{color:var(--gold-300)}
+@media (max-width:900px){.aside{position:static}}
+
+.confirm{border:1px solid var(--gold-500);border-radius:16px;background:#fffdf8;padding:clamp(20px,4vw,36px);box-shadow:0 18px 50px rgba(42,26,64,.12)}
+.pill{display:inline-block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:.3rem .9rem;border-radius:999px}
+.pill-pending{background:#fde9b8;color:#6b4a00}
+.pill-off{background:#ece7f2;color:#7a6c8c}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px;padding:0;list-style:none}
+.summary{display:grid;gap:6px 18px;grid-template-columns:max-content 1fr;margin:16px 0 22px;font-size:.98rem}
+.summary dt{color:var(--muted)}
+.summary dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.pay{display:grid;gap:12px;margin:14px 0 6px}
+.pay-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;border:1px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--ivory);min-width:0}
+.pay-row b{font-family:var(--font-display);font-size:1.25rem;color:var(--purple-700);display:block;line-height:1.2}
+.pay-row span.id{overflow-wrap:anywhere;font-weight:500}
+.pay-actions{display:flex;gap:8px;flex-wrap:wrap}
+.copied{font-size:.85rem;color:var(--ok);min-height:1.2em}
+
+/* faq */
+details{border:1px solid var(--line);border-radius:12px;background:#fffdf8;margin-bottom:12px;padding:0 20px}
+summary{cursor:pointer;font-family:var(--font-display);font-size:1.3rem;font-weight:600;color:var(--purple-700);padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold-700);font-size:1.6rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-bottom:6px}
+
+/* contact */
+.contact-list{display:grid;gap:14px;margin:1.2rem 0 1.6rem}
+.contact-list div{border:1px solid var(--line);border-radius:12px;padding:14px 18px;background:#fffdf8}
+.contact-list small{display:block;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-700);font-size:.72rem;font-weight:500}
+.contact-list a{overflow-wrap:anywhere;font-weight:500}
+.result{margin-top:22px;border:1px solid var(--gold-500);border-radius:12px;padding:18px 20px;background:#fffdf8}
+.result pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.92rem;background:var(--lavender-100);padding:12px 14px;border-radius:8px;margin:10px 0 14px}
+
+/* legal */
+.legal h2{font-size:1.7rem;margin:2rem 0 .6rem}
+.legal p,.legal li{color:var(--ink)}
+.legal ul{padding-left:1.2rem;display:grid;gap:.4rem}
+
+/* footer */
+.site-footer{background:var(--plum-950);color:#d9ccec;padding-block:56px 28px;border-top:1px solid var(--gold-500)}
+.foot-grid{display:grid;gap:36px;grid-template-columns:1.3fr 1fr 1.2fr}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr}}
+.site-footer h4{font-family:var(--font-body);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-300);margin-bottom:.9rem;font-weight:500}
+.site-footer a{color:#e8dcf8;text-decoration:none}
+.site-footer a:hover{color:var(--gold-300);text-decoration:underline}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-brand .w2{font-family:var(--font-display);font-size:1.7rem;letter-spacing:.14em;color:var(--ivory);font-weight:600;line-height:1.1}
+.foot-brand p{font-style:italic;font-family:var(--font-display);font-size:1.25rem;color:var(--gold-300);margin:.4rem 0 0}
+.legal-links{margin-top:36px;padding-top:20px;border-top:1px solid rgba(201,162,74,.3);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.88rem}
+.copy{font-size:.82rem;color:#a999c0;margin:14px 0 0}
+
+/* page transitions */
+.page{animation:rise .6s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+
+<style>html{padding:0}</style>
+</head>
+<body>
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 8l1.2 2.6 2.8.3-2.1 1.9.6 2.8L12 14.2 9.5 15.6l.6-2.8L8 10.9l2.8-.3Z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.5v9M9.6 10c0-1 1-1.6 2.4-1.6s2.4.6 2.4 1.6-1 1.3-2.4 1.6-2.4.6-2.4 1.6 1 1.6 2.4 1.6 2.4-.6 2.4-1.6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+    <symbol id="i-dream" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8A5.5 5.5 0 0 1 17 9a3.5 3.5 0 0 1 .5 7H7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M17.5 3.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6Z" fill="currentColor"/></symbol>
+    <symbol id="i-candle" viewBox="0 0 24 24"><rect x="8.5" y="10.5" width="7" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3c2.2 2.3 2.2 4.2 0 5.6-2.2-1.4-2.2-3.3 0-5.6Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 9v1.5" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="i-crystal" viewBox="0 0 24 24"><path d="M12 3l5 5-2 12H9L7 8Z M7 8h10 M12 3l-2 5 2 12 2-12-2-5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 20h6M12 17v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 20s-8-4.6-8-10.2C4 7 6 5 8.4 5c1.4 0 2.7.8 3.6 2 .9-1.2 2.2-2 3.6-2C18 5 20 7 20 9.8 20 15.4 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="4" cy="6" r="1.2" fill="currentColor"/><circle cx="4" cy="12" r="1.2" fill="currentColor"/><circle cx="4" cy="18" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M5 4l14 7-6 2-2 6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 20c.6-3.6 3.5-5.5 7-5.5s6.4 1.9 7 5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="logo-mark" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="22.5" fill="none" stroke="#c9a24a" stroke-width="1.2"/>
+      <circle cx="24" cy="24" r="19" fill="none" stroke="#c9a24a" stroke-width=".5" opacity=".6"/>
+      <path d="M28.5 11.5A13.5 13.5 0 1 0 36.5 31 11 11 0 0 1 28.5 11.5Z" fill="#e8cc86"/>
+      <path d="M33 14l1.1 2.6 2.7.3-2 1.8.6 2.7L33 20l-2.4 1.4.6-2.7-2-1.8 2.7-.3Z" fill="#fbf7ee"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#home" id="skipLink">Skip to content</a>
+
+<header class="site-header band">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="See With Kayla Webb, home">
+      <svg aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span><span class="w1">SEE WITH</span><span class="w2">KAYLA WEBB</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home" data-r="home">Home</a>
+      <a href="#about" data-r="about">About Kayla</a>
+      <a href="#readings" data-r="readings">Readings</a>
+      <a href="#cleansing" data-r="cleansing">Cleansing</a>
+      <a href="#packages" data-r="packages">Packages</a>
+      <a href="#contact" data-r="contact">Contact</a>
+      <a href="#faq" data-r="faq">FAQ</a>
+      <a href="#book" data-r="book" class="nav-book">Book an Appointment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<div class="page" data-page="home" hidden>
+  <section class="hero band on-dark" aria-labelledby="h-home">
+    <svg class="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e8cc86" stop-opacity=".38"/><stop offset=".5" stop-color="#c9a24a" stop-opacity=".12"/><stop offset="1" stop-color="#c9a24a" stop-opacity="0"/></radialGradient>
+        <linearGradient id="moonfill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf0cf"/><stop offset="1" stop-color="#d9b560"/></linearGradient>
+        <linearGradient id="cry1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9a2e6" stop-opacity=".85"/><stop offset="1" stop-color="#4a1f7a" stop-opacity=".9"/></linearGradient>
+        <linearGradient id="cry2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3d6f7" stop-opacity=".8"/><stop offset="1" stop-color="#5e2f95" stop-opacity=".9"/></linearGradient>
+        <mask id="crescent"><rect width="1200" height="700" fill="#fff"/><circle cx="985" cy="175" r="104" fill="#000"/></mask>
+      </defs>
+      <g id="heroStars"></g>
+      <g class="moon-g">
+        <circle cx="935" cy="210" r="330" fill="url(#glow)"/>
+        <circle class="float" cx="935" cy="210" r="118" fill="url(#moonfill)" mask="url(#crescent)"/>
+      </g>
+      <g opacity=".9">
+        <polygon points="70,700 120,520 165,700" fill="url(#cry1)"/>
+        <polygon points="150,700 215,470 270,700" fill="url(#cry2)"/>
+        <polygon points="250,700 290,580 330,700" fill="url(#cry1)"/>
+        <path d="M120 520V700M215 470V700" stroke="#e8cc86" stroke-opacity=".35" fill="none"/>
+        <polygon points="880,700 940,560 985,700" fill="url(#cry2)"/>
+        <polygon points="960,700 1030,440 1095,700" fill="url(#cry1)"/>
+        <polygon points="1070,700 1115,560 1160,700" fill="url(#cry2)"/>
+        <path d="M1030 440V700M940 560V700" stroke="#e8cc86" stroke-opacity=".35" fill="none"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Spiritual readings and guidance</p>
+        <h1 id="h-home">SEE WITH KAYLA WEBB</h1>
+        <p class="sub">Clarity for Your Journey.</p>
+        <p class="lead">Discover a space for spiritual reflection, personal insight and guidance. Explore our readings and virtual spiritual consultations in a welcoming and private environment.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="#readings">Explore Our Services</a>
+          <a class="btn btn-ghost" href="#book">Book an Appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s band">
+    <div class="wrap narrow" style="text-align:center">
+      <div class="divider" data-phases></div>
+      <h2 style="margin:1rem 0 1rem">Welcome to See With Kayla Webb</h2>
+      <p style="font-size:1.12rem;color:var(--muted)">Every journey is different, and sometimes we all need a moment to pause, reflect and seek clarity. See With Kayla Webb offers spiritual readings and virtual consultations designed to encourage reflection, self-awareness and personal growth.</p>
+    </div>
+  </section>
+
+  <section class="s s-cream band" aria-labelledby="h-feat">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Featured services</p><h2 id="h-feat">Find the reading that fits your question</h2></div>
+      <div class="grid" id="homeGrid"></div>
+    </div>
+  </section>
+
+  <section class="s s-plum on-dark band" aria-labelledby="h-why">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">Why choose us</p><h2 id="h-why">A calm, private and respectful experience</h2></div>
+      <div class="why">
+        <div><svg aria-hidden="true"><use href="#i-lock"/></svg><p>Private and confidential consultations</p></div>
+        <div><svg aria-hidden="true"><use href="#i-screen"/></svg><p>Convenient online appointments</p></div>
+        <div><svg aria-hidden="true"><use href="#i-hand"/></svg><p>A welcoming and respectful experience</p></div>
+        <div><svg aria-hidden="true"><use href="#i-list"/></svg><p>Different reading options</p></div>
+        <div><svg aria-hidden="true"><use href="#i-pointer"/></svg><p>Simple online booking process</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s band">
+    <div class="wrap cta">
+      <h2>Ready to take a moment for yourself?</h2>
+      <p>Choose a service, pick a date and send your appointment request. Payment instructions follow by WhatsApp and email.</p>
+      <div class="btn-row"><a class="btn btn-purple" href="#book">Book an Appointment</a><a class="btn btn-line" href="#faq">Read the FAQ</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="page" data-page="about" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">About Kayla</p><h1>A space to pause and reflect</h1></div>
+  </section>
+  <section class="s band">
+    <div class="wrap split">
+      <div>
+        <div class="photo-frame" id="aboutPhoto"></div>
+      </div>
+      <div>
+        <p class="eyebrow">Welcome</p>
+        <h2 style="margin-bottom:1rem">Hello, and welcome to See With Kayla Webb</h2>
+        <p>See With Kayla Webb is a space for spiritual reflection, personal insight and guidance. Our focus is on helping you take a quiet moment, look at the questions you are carrying and approach them with more clarity.</p>
+        <p>Readings and consultations are offered online, in a welcoming and private setting, with respect for where you are on your own journey.</p>
+        <p>Whether you come with a question about love, work, a dream or simply a need to reflect, you are welcome here.</p>
+        <div class="btn-row" style="margin-top:1.4rem"><a class="btn btn-purple" href="#readings">View Readings</a><a class="btn btn-line" href="#contact">Get in Touch</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- READINGS -->
+<div class="page" data-page="readings" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">Spiritual Readings</p><h1>Readings for reflection and insight</h1><p>Choose the reading that suits your question.</p></div>
+  </section>
+  <section class="s band">
+    <div class="wrap">
+      <div class="grid" id="readingsGrid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- CLEANSING -->
+<div class="page" data-page="cleansing" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">Spiritual Cleansing</p><h1>Virtual spiritual cleansing consultations</h1><p>Calm, respectful consultations held online.</p></div>
+  </section>
+  <section class="s band">
+    <div class="wrap">
+      <div class="notice" style="margin-bottom:32px"><strong>Please note:</strong> All cleansing services are virtual consultations.</div>
+      <div class="grid" id="cleansingGrid"></div>
+      <div class="cta" style="margin-top:44px"><a class="btn btn-purple" href="#book" data-book="cleansing-virtual">Book a Consultation</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- PACKAGES -->
+<div class="page" data-page="packages" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">Packages</p><h1>Guidance packages</h1><p>Combine services into a package for more guidance at one price.</p></div>
+  </section>
+  <section class="s band">
+    <div class="wrap">
+      <div class="grid" id="packageGrid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- BOOK -->
+<div class="page" data-page="book" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">Book an Appointment</p><h1>Request your appointment</h1><p>Choose a service and a time, then send your request. Payment is made separately after you submit.</p></div>
+  </section>
+  <section class="s band">
+    <div class="wrap book-grid">
+      <div id="bookMain">
+        <form id="bookForm" novalidate>
+          <fieldset class="fieldset">
+            <legend>1. Choose a service</legend>
+            <div class="field" style="margin-bottom:0">
+              <label for="f-service">Service <span class="req">*</span></label>
+              <select id="f-service" name="service" required></select>
+              <div class="err" id="e-service" aria-live="polite"></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>2. Choose a date and time</legend>
+            <div class="cal-head">
+              <button type="button" class="cal-nav" id="calPrev" aria-label="Previous month">&larr;</button>
+              <strong id="calTitle" aria-live="polite"></strong>
+              <button type="button" class="cal-nav" id="calNext" aria-label="Next month">&rarr;</button>
+            </div>
+            <div class="cal" id="cal" role="group" aria-label="Available dates"></div>
+            <div class="err" id="e-date" aria-live="polite"></div>
+            <p class="lab" style="margin:10px 0 4px">Available times <span class="req">*</span></p>
+            <div class="slots" id="slots" role="group" aria-label="Available times"></div>
+            <p class="hint" id="tzNote" style="margin-top:10px"></p>
+            <div class="err" id="e-time" aria-live="polite"></div>
+          </fieldset>
+
+          <fieldset class="fieldset">
+            <legend>3. Your details</legend>
+            <div class="field"><label for="f-name">Full name <span class="req">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required><div class="err" id="e-name" aria-live="polite"></div></div>
+            <div class="field"><label for="f-email">Email address <span class="req">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required><div class="err" id="e-email" aria-live="polite"></div></div>
+            <div class="field"><label for="f-phone">WhatsApp or phone number <span class="req">*</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="Include country code, e.g. +1 555 123 4567" required><div class="err" id="e-phone" aria-live="polite"></div></div>
+            <div class="field" style="margin-bottom:0"><label for="f-notes">Booking notes (optional)</label><textarea id="f-notes" name="notes" placeholder="Anything you would like Kayla to know before your appointment"></textarea></div>
+          </fieldset>
+
+          <div class="notice" style="margin-bottom:18px"><strong>Your appointment request is not confirmed until payment has been received and verified. Payment instructions will be sent to you through WhatsApp and email.</strong></div>
+          <div class="field">
+            <div class="checkline"><input type="checkbox" id="f-agree" name="agree"><label for="f-agree">I understand that my appointment is not confirmed until payment is received and verified, and I have read the <a href="#terms">Terms and Conditions</a> and <a href="#cancellation">Cancellation and Refund Policy</a>. <span class="req">*</span></label></div>
+            <div class="err" id="e-agree" aria-live="polite"></div>
+          </div>
+          <button class="btn btn-purple" type="submit">Submit booking request</button>
+        </form>
+
+        <div class="confirm" id="confirm" hidden></div>
+      </div>
+
+      <aside class="aside" aria-label="How booking works">
+        <h3>How booking works</h3>
+        <ol>
+          <li>Select a service and submit your appointment request.</li>
+          <li>You receive payment instructions through WhatsApp and email.</li>
+          <li>You pay using one of the accepted payment methods, outside this website.</li>
+          <li>Payment is verified by the business.</li>
+          <li>Your appointment is confirmed only after payment verification.</li>
+        </ol>
+        <div class="notice"><strong>No payment is taken on this website.</strong> We never ask for card details here.</div>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT -->
+<div class="page" data-page="contact" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">Contact</p><h1>Get in touch</h1><p>Questions before booking? Send a message by WhatsApp or email.</p></div>
+  </section>
+  <section class="s band">
+    <div class="wrap split" style="align-items:start">
+      <div>
+        <h2>Reach Kayla</h2>
+        <div class="contact-list">
+          <div><small>WhatsApp</small><a href="https://wa.me/13349092370" target="_blank" rel="noopener">+1 (334) 909-2370</a></div>
+          <div><small>Email</small><a href="mailto:spiritualorderofifa@gmail.com">spiritualorderofifa@gmail.com</a> <button type="button" class="btn btn-line btn-sm" data-copy="spiritualorderofifa@gmail.com" style="margin-left:6px">Copy</button></div>
+        </div>
+        <a class="btn btn-gold" href="https://wa.me/13349092370" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+      <div>
+        <form id="contactForm" novalidate>
+          <div class="field"><label for="c-name">Full name <span class="req">*</span></label><input id="c-name" type="text" autocomplete="name"><div class="err" id="ce-name" aria-live="polite"></div></div>
+          <div class="field"><label for="c-email">Email address <span class="req">*</span></label><input id="c-email" type="email" autocomplete="email"><div class="err" id="ce-email" aria-live="polite"></div></div>
+          <div class="field"><label for="c-subject">Subject <span class="req">*</span></label><input id="c-subject" type="text"><div class="err" id="ce-subject" aria-live="polite"></div></div>
+          <div class="field"><label for="c-message">Message <span class="req">*</span></label><textarea id="c-message"></textarea><div class="err" id="ce-message" aria-live="polite"></div></div>
+          <button class="btn btn-purple" type="submit">Prepare my message</button>
+        </form>
+        <div class="result" id="contactResult" hidden></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FAQ -->
+<div class="page" data-page="faq" hidden>
+  <section class="page-head band on-dark">
+    <svg class="stars" data-stars aria-hidden="true"></svg>
+    <div class="wrap"><p class="eyebrow">FAQ</p><h1>Frequently asked questions</h1></div>
+  </section>
+  <section class="s band">
+    <div class="wrap narrow">
+      <details><summary>How do I book an appointment?</summary><p>Go to <a href="#book">Book an Appointment</a>, choose a service, pick an available date and time, enter your name, email and WhatsApp or phone number, then submit your request. Payment instructions follow by WhatsApp and email.</p></details>
+      <details><summary>Are consultations conducted online?</summary><p>Yes. All readings and spiritual consultations are virtual.</p></details>
+      <details><summary>How do I make payment?</summary><p>Payment is made separately, outside this website. After you submit a request you will receive payment instructions through WhatsApp and email, listing the accepted payment methods. This website does not take payments or card details.</p></details>
+      <details><summary>When is my appointment confirmed?</summary><p>Your appointment is confirmed only after payment has been received and verified. Until then your request has a pending payment status.</p></details>
+      <details><summary>Can I reschedule an appointment?</summary><p>Please contact Kayla by WhatsApp or email as early as possible. See the <a href="#cancellation">Cancellation and Refund Policy</a> for the current terms.</p></details>
+      <details><summary>How will I receive my consultation?</summary><p>Consultations are held virtually. The way your session will be delivered will be confirmed with you in your booking messages.</p></details>
+      <details><summary>Are my personal details kept private?</summary><p>Your details are used to arrange and manage your appointment and to reply to you. See the <a href="#privacy">Privacy Policy</a> for more information.</p></details>
+    </div>
+  </section>
+</div>
+
+<!-- LEGAL -->
+<div class="page" data-page="privacy" hidden>
+  <section class="page-head band on-dark"><svg class="stars" data-stars aria-hidden="true"></svg><div class="wrap"><p class="eyebrow">Legal</p><h1>Privacy Policy</h1></div></section>
+  <section class="s band"><div class="wrap narrow legal">
+    <div class="draft"><strong>Draft for review.</strong> Edit the highlighted items and have this reviewed before publication. Effective date: <span class="ph">[date]</span></div>
+    <h2>Who we are</h2><p>This website is operated by <span class="ph">[legal business name / owner name]</span> under the name See With Kayla Webb. Contact: spiritualorderofifa@gmail.com.</p>
+    <h2>Information we collect</h2><p>When you request an appointment or contact us, you may provide your full name, email address, WhatsApp or phone number, selected service, preferred date and time, and any notes you choose to include.</p>
+    <h2>How we use it</h2><ul><li>To arrange, manage and communicate about your appointment.</li><li>To send payment instructions and verify payment.</li><li>To reply to your enquiries.</li></ul>
+    <h2>Payments</h2><p>This website does not process payments and does not collect or store card details. Payments are made separately using the methods communicated to you.</p>
+    <h2>Messaging services</h2><p>If you contact us through WhatsApp or email, those services handle your messages under their own privacy terms.</p>
+    <h2>Sharing, storage and retention</h2><p>We do not sell your personal information. We keep it for <span class="ph">[retention period]</span> and share it only where <span class="ph">[describe any sharing]</span>.</p>
+    <h2>Your choices</h2><p>You may ask us to access, correct or delete your information by contacting us. <span class="ph">[Add region-specific rights if required]</span></p>
+  </div></section>
+</div>
+
+<div class="page" data-page="terms" hidden>
+  <section class="page-head band on-dark"><svg class="stars" data-stars aria-hidden="true"></svg><div class="wrap"><p class="eyebrow">Legal</p><h1>Terms and Conditions</h1></div></section>
+  <section class="s band"><div class="wrap narrow legal">
+    <div class="draft"><strong>Draft for review.</strong> Edit the highlighted items and have this reviewed before publication. Effective date: <span class="ph">[date]</span></div>
+    <h2>Our services</h2><p>See With Kayla Webb offers spiritual readings, tarot readings, dream interpretation, spiritual guidance and virtual spiritual consultations. Service descriptions, durations and prices are shown on the website and may be updated.</p>
+    <h2>Booking</h2><p>Submitting a booking form is a request, not a confirmed appointment. An appointment is confirmed only after payment has been received and verified.</p>
+    <h2>Payment</h2><p>Payment is made outside this website using the accepted methods sent to you through WhatsApp and email. Prices are in USD unless stated otherwise.</p>
+    <h2>Nature of services</h2><p>Services are provided for personal reflection, entertainment or spiritual guidance. See the <a href="#disclaimer">Spiritual Services Disclaimer</a>.</p>
+    <h2>Your responsibilities</h2><ul><li>Provide accurate contact details.</li><li>Attend at the agreed time.</li><li>Use services lawfully and respectfully.</li></ul>
+    <h2>Changes and governing law</h2><p>We may update these terms. These terms are governed by the laws of <span class="ph">[jurisdiction]</span>.</p>
+  </div></section>
+</div>
+
+<div class="page" data-page="cancellation" hidden>
+  <section class="page-head band on-dark"><svg class="stars" data-stars aria-hidden="true"></svg><div class="wrap"><p class="eyebrow">Legal</p><h1>Cancellation and Refund Policy</h1></div></section>
+  <section class="s band"><div class="wrap narrow legal">
+    <div class="draft"><strong>Draft for review.</strong> The business has not confirmed its cancellation or refund terms. Complete each highlighted item before publication.</div>
+    <h2>Rescheduling</h2><p>To reschedule, contact us by WhatsApp or email at least <span class="ph">[number]</span> hours before your appointment.</p>
+    <h2>Cancellation</h2><p>To cancel, contact us at least <span class="ph">[number]</span> hours before your appointment. <span class="ph">[Describe what happens to payments for late cancellations or missed appointments.]</span></p>
+    <h2>Refunds</h2><p><span class="ph">[State whether refunds are offered, in which situations, how requests are made and how long they take.]</span></p>
+    <h2>Unverified payments</h2><p>Appointments are confirmed only after payment is verified. A request with no verified payment is not a confirmed appointment.</p>
+    <h2>Contact</h2><p>WhatsApp +1 (334) 909-2370 or spiritualorderofifa@gmail.com.</p>
+  </div></section>
+</div>
+
+<div class="page" data-page="disclaimer" hidden>
+  <section class="page-head band on-dark"><svg class="stars" data-stars aria-hidden="true"></svg><div class="wrap"><p class="eyebrow">Legal</p><h1>Spiritual Services Disclaimer</h1></div></section>
+  <section class="s band"><div class="wrap narrow legal">
+    <div class="draft"><strong>Draft for review.</strong> Have this reviewed before publication.</div>
+    <h2>Purpose of services</h2><p>Spiritual readings, tarot readings, dream interpretation, spiritual guidance and virtual spiritual consultations are offered for personal reflection, entertainment or spiritual guidance.</p>
+    <h2>Not professional advice</h2><p>Our services are not a substitute for medical, mental health, legal or financial advice. If you need that kind of help, please consult a qualified professional. If you are in crisis or in danger, contact your local emergency services.</p>
+    <h2>Virtual consultations</h2><p>Cleansing and wellness consultations are conducted virtually.</p>
+    <h2>Age</h2><p><span class="ph">[State any minimum age requirement]</span></p>
+  </div></section>
+</div>
+
+</main>
+
+<footer class="site-footer band">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><div class="w2">SEE WITH KAYLA WEBB</div><p>Clarity for Your Journey.</p></div>
+      <div>
+        <h4>Quick links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#readings">Readings</a></li><li><a href="#cleansing">Cleansing</a></li><li><a href="#packages">Packages</a></li><li><a href="#book">Book Now</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/13349092370" target="_blank" rel="noopener">+1 (334) 909-2370</a></li>
+          <li>Email: <a href="mailto:spiritualorderofifa@gmail.com" style="overflow-wrap:anywhere">spiritualorderofifa@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal-links">
+      <a href="#privacy">Privacy Policy</a><a href="#terms">Terms and Conditions</a><a href="#cancellation">Cancellation and Refund Policy</a><a href="#disclaimer">Spiritual Services Disclaimer</a>
+    </div>
+    <p class="copy">&copy; <span id="yr"></span> See With Kayla Webb.</p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   EDIT HERE: business details, services, prices, packages, availability
+   ===================================================================== */
+const SITE = {
+  whatsappNumber: "13349092370",            // digits only, used in wa.me links
+  whatsappDisplay: "+1 (334) 909-2370",
+  email: "spiritualorderofifa@gmail.com",
+  timezoneNote: "Times are shown in Eastern Time (ET).", // PLACEHOLDER: set to the business's real time zone
+  photo: ""                                  // paste an image URL or data: URI to show Kayla's photo on the About page
+};
+
+/* Leave price / duration empty ("") to show a placeholder. Example: price:"50", duration:"30" */
+const SERVICES = [
+  {id:"general",  group:"Readings", icon:"i-moon",   name:"General Spiritual Reading",        desc:"A reflective reading offering general spiritual insight and perspective on where you are on your journey.", duration:"", price:"33"},
+  {id:"love",     group:"Readings", icon:"i-heart",  name:"Love and Relationship Reading",    desc:"Reflection on relationships, connection and the feelings around them, offered to support your own understanding.", duration:"", price:"44"},
+  {id:"tarot",    group:"Readings", icon:"i-cards",  name:"Tarot Reading",                    desc:"A tarot card reading used as a tool for reflection, exploring the themes and questions you bring.", duration:"", price:"55"},
+  {id:"career",   group:"Readings", icon:"i-coin",   name:"Career and Financial Reading",     desc:"Spiritual reflection on work, purpose and money matters. It is not financial advice.", duration:"", price:"66"},
+  {id:"detailed", group:"Readings", icon:"i-crystal",name:"Detailed Life Reading",            desc:"A longer, more in-depth reading for looking at several areas of your life together.", duration:"", price:"99"},
+  {id:"dream",    group:"Readings", icon:"i-dream",  name:"Dream Interpretation",             desc:"Explore the symbols and feelings in your dreams and what they may mean for you.", duration:"", price:"22"},
+  {id:"guidance", group:"Readings", icon:"i-candle", name:"Spiritual Guidance Consultation",  desc:"A supportive conversation for spiritual guidance as you think through a question or season of life.", duration:"", price:"77"},
+  {id:"cleansing-virtual", group:"Cleansing", icon:"i-candle",  name:"Virtual Spiritual Cleansing Consultation", desc:"A virtual consultation to talk through your spiritual cleansing needs and the practices that may support you.", duration:"", price:"88"},
+  {id:"cleansing-womb", group:"Cleansing", icon:"i-heart", name:"Womb Cleansing Consultation", desc:"A virtual consultation for spiritual and emotional cleansing and renewal connected to the womb. It is spiritual guidance, not medical advice or treatment.", duration:"", price:"111"},
+  {id:"cleansing-wellness",group:"Cleansing", icon:"i-moon",    name:"Spiritual Wellness Consultation",          desc:"A calm online conversation about spiritual wellbeing, balance and habits that support peace of mind.", duration:"", price:"44"},
+  {id:"cleansing-reflect", group:"Cleansing", icon:"i-crystal", name:"Personal Spiritual Reflection Session",    desc:"A quiet one-to-one virtual session for reflection, intention-setting and clarity.", duration:"", price:"55"}
+];
+
+/* Package contents and prices are placeholders until confirmed. */
+const PACKAGES = [
+  {id:"pkg-essential", name:"Essential Package", desc:"[Short description of the Essential Package]", price:"111", items:["General Spiritual Reading (example)","[Add included service]"]},
+  {id:"pkg-premium",   name:"Premium Package",   desc:"[Short description of the Premium Package]",   price:"222", items:["General Spiritual Reading (example)","Tarot Reading (example)","[Add included service]"], featured:true},
+  {id:"pkg-complete",  name:"Complete Guidance Package", desc:"[Short description of the Complete Guidance Package]", price:"333", items:["Detailed Life Reading (example)","Spiritual Guidance Consultation (example)","Virtual Spiritual Cleansing Consultation (example)","[Add included service]"]}
+];
+
+/* Availability. Keys are weekdays (0 = Sunday ... 6 = Saturday); values are start times in 24h "HH:MM".
+   PLACEHOLDER hours: replace with Kayla's real availability. Remove a weekday to close it. */
+const AVAILABILITY = {
+  weekly: {
+    1:["10:00","12:00","14:00","16:00"],
+    2:["10:00","12:00","14:00","16:00"],
+    3:["10:00","12:00","14:00","16:00"],
+    4:["10:00","12:00","14:00","16:00"],
+    5:["10:00","12:00","14:00","16:00"],
+    6:["11:00","13:00","15:00"]
+  },
+  blockedDates: [],   // e.g. ["2026-12-25","2026-12-31"]
+  blockedSlots: {},   // e.g. {"2026-12-10":["12:00","14:00"]}
+  leadDays: 1,        // earliest bookable day is today + leadDays
+  daysAhead: 60       // how far ahead people can book
+};
+
+/* Payment methods. Shown only in the booking confirmation panel. No card details are ever collected. */
+const PAYMENT_METHODS = [
+  {name:"Cash App",  display:"$LadyDRoss",        href:"https://cash.app/$LadyDRoss"},
+  {name:"PayPal",    display:"@blackbonnie620",   href:"https://paypal.me/blackbonnie620"},
+  {name:"Apple Pay", display:"+1 (386) 290-4930", copy:"+13862904930"},
+  {name:"Zelle",     display:"+1 (443) 208-2964", copy:"+14432082964"}
+];
+/* ===================================================================== */
+
+const ROUTES = {
+  home:{t:"See With Kayla Webb | Clarity for Your Journey",d:"Spiritual readings, tarot, dream interpretation and virtual spiritual consultations. Clarity for Your Journey."},
+  about:{t:"About Kayla | See With Kayla Webb",d:"Learn about See With Kayla Webb, a space for spiritual reflection, personal insight and guidance."},
+  readings:{t:"Spiritual Readings | See With Kayla Webb",d:"Explore spiritual, love, tarot, career, life and dream readings offered online by See With Kayla Webb."},
+  cleansing:{t:"Spiritual Cleansing Consultations | See With Kayla Webb",d:"Virtual spiritual cleansing, wellness and reflection consultations with See With Kayla Webb."},
+  packages:{t:"Packages | See With Kayla Webb",d:"Essential, Premium and Complete Guidance packages from See With Kayla Webb."},
+  book:{t:"Book an Appointment | See With Kayla Webb",d:"Request a spiritual reading or consultation. Payment is made separately and appointments are confirmed after payment verification."},
+  contact:{t:"Contact | See With Kayla Webb",d:"Contact See With Kayla Webb by WhatsApp or email."},
+  faq:{t:"FAQ | See With Kayla Webb",d:"Answers about booking, payment, confirmation and privacy at See With Kayla Webb."},
+  privacy:{t:"Privacy Policy | See With Kayla Webb",d:"Privacy Policy draft for See With Kayla Webb."},
+  terms:{t:"Terms and Conditions | See With Kayla Webb",d:"Terms and Conditions draft for See With Kayla Webb."},
+  cancellation:{t:"Cancellation and Refund Policy | See With Kayla Webb",d:"Cancellation and Refund Policy draft for See With Kayla Webb."},
+  disclaimer:{t:"Spiritual Services Disclaimer | See With Kayla Webb",d:"Spiritual Services Disclaimer for See With Kayla Webb."}
+};
+
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const svgUse = id => '<svg class="ico" aria-hidden="true"><use href="#' + id + '"/></svg>';
+
+/* ---------- decorative generators ---------- */
+function rng(seed){ let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+function stars(target, w, h, n, seed){
+  const r = rng(seed); let out = "";
+  for(let i=0;i<n;i++){
+    const x=(r()*w).toFixed(1), y=(r()*h).toFixed(1), rad=(0.6+r()*1.7).toFixed(1), d=(r()*4).toFixed(1);
+    out += '<circle class="twinkle" cx="'+x+'" cy="'+y+'" r="'+rad+'" fill="'+(r()>.7?'#e8cc86':'#f6efff')+'" style="animation-delay:-'+d+'s"/>';
+  }
+  target.innerHTML = out;
+}
+function phases(el){
+  const paths = [null,
+    "M12 2A10 10 0 0 1 12 22A6 10 0 0 0 12 2Z",
+    "M12 2A10 10 0 0 1 12 22Z",
+    "M12 2A10 10 0 0 1 12 22A6 10 0 0 1 12 2Z", "full"];
+  const order = [0,1,2,3,4,3,2,1,0];
+  el.innerHTML = [0,1,2,3,4].map(i=>{
+    const p = paths[i];
+    const lit = i===0 ? "" : (p==="full" ? '<circle cx="12" cy="12" r="10" fill="currentColor"/>' : '<path d="'+p+'" fill="currentColor"/>');
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.2"/>'+lit+'</svg>';
+  }).join("");
+}
+
+/* ---------- service rendering ---------- */
+const priceTxt = s => s.price ? 'USD $' + esc(s.price) : '<span class="ph">USD $[price to be confirmed]</span>';
+const durTxt = s => s.duration ? esc(s.duration) + ' min' : '<span class="ph">[duration to be confirmed]</span>';
+
+function serviceCard(s, opts){
+  const full = opts && opts.full;
+  const link = s.group === "Cleansing" ? "#cleansing" : "#readings";
+  return '<article class="card">' + svgUse(s.icon) + '<h3>' + esc(s.name) + '</h3><p>' + esc(s.desc) + '</p>' +
+    (full ? '<dl class="meta"><div><dt>Price</dt><dd>' + priceTxt(s) + '</dd></div></dl>' : '') +
+    '<div class="actions"><a class="btn btn-purple btn-sm" href="#book" data-book="' + s.id + '">Book Now</a>' +
+    (full ? '' : '<a class="btn btn-line btn-sm" href="' + link + '">Explore</a>') + '</div></article>';
+}
+function renderServices(){
+  const home = ["general","love","tarot","career","dream","cleansing-virtual"].map(id => SERVICES.find(s=>s.id===id));
+  $("#homeGrid").innerHTML = home.map(s => {
+    const label = s.id==="cleansing-virtual" ? Object.assign({}, s, {name:"Spiritual Cleansing Consultations"}) : s;
+    return serviceCard(label);
+  }).join("");
+  $("#readingsGrid").innerHTML = SERVICES.filter(s=>s.group==="Readings").map(s=>serviceCard(s,{full:true})).join("");
+  $("#cleansingGrid").innerHTML = SERVICES.filter(s=>s.group==="Cleansing").map(s=>serviceCard(s,{full:true})).join("");
+  $("#packageGrid").innerHTML = PACKAGES.map(p =>
+    '<article class="card' + (p.featured?' featured':'') + '">' + (p.featured?'<span class="tag">Featured</span>':'') +
+    '<h3>' + esc(p.name) + '</h3><p style="flex:none">' + esc(p.desc) + '</p>' +
+    '<div style="font-family:var(--font-display);font-size:1.7rem;color:var(--purple-700)">' + priceTxt(p) + '</div>' +
+    '<ul class="ticks" style="flex:1">' + p.items.map(i=>'<li>'+esc(i)+'</li>').join("") + '</ul>' +
+    '<div class="actions"><a class="btn btn-purple" href="#book" data-book="' + p.id + '">Book Now</a></div></article>').join("");
+  const sel = $("#f-service");
+  let html = '<option value="">Select a service</option>';
+  ["Readings","Cleansing"].forEach(g => {
+    html += '<optgroup label="' + (g==="Readings"?"Spiritual readings":"Spiritual cleansing consultations") + '">' +
+      SERVICES.filter(s=>s.group===g).map(s=>'<option value="'+s.id+'">'+esc(s.name)+'</option>').join("") + '</optgroup>';
+  });
+  html += '<optgroup label="Packages">' + PACKAGES.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join("") + '</optgroup>';
+  sel.innerHTML = html;
+}
+const serviceName = id => { const s = SERVICES.find(x=>x.id===id) || PACKAGES.find(x=>x.id===id); return s ? s.name : ""; };
+
+/* ---------- about photo ---------- */
+function renderPhoto(){
+  const f = $("#aboutPhoto");
+  if(SITE.photo){ f.innerHTML = '<img alt="Kayla Webb" src="' + esc(SITE.photo) + '">'; }
+  else f.innerHTML = '<div class="ph-msg"><svg aria-hidden="true"><use href="#i-person"/></svg><span>Photo of Kayla<br>(replace later)</span></div>';
+}
+
+/* ---------- router ---------- */
+function route(){
+  let name = (location.hash || "").replace("#","") || "home";
+  if(!ROUTES[name]) name = "home";
+  $$(".page").forEach(p => { p.hidden = p.dataset.page !== name; });
+  $$("#nav a[data-r]").forEach(a => { if(a.dataset.r === name) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  document.title = ROUTES[name].t;
+  let m = $('meta[name="description"]'); if(m) m.setAttribute("content", ROUTES[name].d);
+  $("#nav").classList.remove("open"); $("#menuBtn").setAttribute("aria-expanded","false");
+  if(name === "book") initBookView();
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange", route);
+$("#menuBtn").addEventListener("click", e => {
+  const open = $("#nav").classList.toggle("open");
+  e.currentTarget.setAttribute("aria-expanded", String(open));
+});
+
+/* ---------- booking state ---------- */
+const state = {service:"", date:"", time:"", month:null};
+const pad = n => String(n).padStart(2,"0");
+const iso = d => d.getFullYear() + "-" + pad(d.getMonth()+1) + "-" + pad(d.getDate());
+const fmtDate = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y,m-1,d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}); };
+const fmtTime = t => { const [h,m] = t.split(":").map(Number); return ((h%12)||12) + ":" + pad(m) + " " + (h<12?"AM":"PM"); };
+function today0(){ const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+function bounds(){ const a = today0(); const min = new Date(a); min.setDate(min.getDate()+AVAILABILITY.leadDays); const max = new Date(a); max.setDate(max.getDate()+AVAILABILITY.daysAhead); return {min, max}; }
+function slotsFor(d){
+  const {min,max} = bounds(); if(d<min || d>max) return [];
+  const key = iso(d); if(AVAILABILITY.blockedDates.includes(key)) return [];
+  const base = AVAILABILITY.weekly[d.getDay()] || [];
+  const blocked = AVAILABILITY.blockedSlots[key] || [];
+  return base.filter(t => !blocked.includes(t));
+}
+function renderCal(){
+  const {min,max} = bounds();
+  if(!state.month){ state.month = new Date(min.getFullYear(), min.getMonth(), 1); }
+  const y = state.month.getFullYear(), mo = state.month.getMonth();
+  $("#calTitle").textContent = state.month.toLocaleDateString("en-US",{month:"long",year:"numeric"});
+  $("#calPrev").disabled = (y === min.getFullYear() && mo <= min.getMonth()) || (y < min.getFullYear());
+  $("#calNext").disabled = (y === max.getFullYear() && mo >= max.getMonth()) || (y > max.getFullYear());
+  const first = new Date(y,mo,1).getDay(), days = new Date(y,mo+1,0).getDate();
+  let h = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(d=>'<div class="dow" aria-hidden="true">'+d+'</div>').join("");
+  for(let i=0;i<first;i++) h += '<div class="blank"></div>';
+  for(let d=1; d<=days; d++){
+    const dt = new Date(y,mo,d), key = iso(dt), ok = slotsFor(dt).length>0;
+    h += '<button type="button" data-date="'+key+'" '+(ok?'':'disabled ')+'aria-pressed="'+(state.date===key)+'" aria-label="'+esc(fmtDate(key))+(ok?'':' (unavailable)')+'">'+d+'</button>';
+  }
+  $("#cal").innerHTML = h;
+}
+function renderSlots(){
+  const box = $("#slots");
+  if(!state.date){ box.innerHTML = '<span class="hint">Choose a date to see available times.</span>'; return; }
+  const [y,m,d] = state.date.split("-").map(Number);
+  const list = slotsFor(new Date(y,m-1,d));
+  box.innerHTML = list.length ? list.map(t=>'<button type="button" data-time="'+t+'" aria-pressed="'+(state.time===t)+'">'+fmtTime(t)+'</button>').join("") : '<span class="hint">No times available on this date.</span>';
+}
+$("#calPrev").addEventListener("click", () => { state.month = new Date(state.month.getFullYear(), state.month.getMonth()-1, 1); renderCal(); });
+$("#calNext").addEventListener("click", () => { state.month = new Date(state.month.getFullYear(), state.month.getMonth()+1, 1); renderCal(); });
+$("#cal").addEventListener("click", e => {
+  const b = e.target.closest("button[data-date]"); if(!b || b.disabled) return;
+  state.date = b.dataset.date; state.time = ""; $("#e-date").textContent = ""; renderCal(); renderSlots();
+});
+$("#slots").addEventListener("click", e => {
+  const b = e.target.closest("button[data-time]"); if(!b) return;
+  state.time = b.dataset.time; $("#e-time").textContent = ""; renderSlots();
+});
+$("#f-service").addEventListener("change", e => { state.service = e.target.value; });
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-book]"); if(b){ state.service = b.dataset.book; }
+});
+
+function initBookView(){
+  $("#tzNote").textContent = SITE.timezoneNote;
+  $("#f-service").value = state.service;
+  $("#confirm").hidden = true; $("#bookForm").hidden = false;
+  renderCal(); renderSlots();
+}
+
+/* ---------- messages ---------- */
+const waLink = text => "https://wa.me/" + SITE.whatsappNumber + "?text=" + encodeURIComponent(text);
+const mailLink = (subj, body) => "mailto:" + SITE.email + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
+
+function setErr(id, msg){ const el = $("#"+id); if(el) el.textContent = msg || ""; return !msg; }
+
+$("#bookForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = {
+    service: $("#f-service").value, name: $("#f-name").value.trim(), email: $("#f-email").value.trim(),
+    phone: $("#f-phone").value.trim(), notes: $("#f-notes").value.trim(), agree: $("#f-agree").checked
+  };
+  let ok = true, first = null;
+  const chk = (id, cond, msg, focusId) => { const good = setErr(id, cond ? "" : msg); if(!good && !first) first = focusId; ok = ok && good; };
+  chk("e-service", !!v.service, "Please select a service.", "f-service");
+  chk("e-date", !!state.date, "Please select an available date.", "cal");
+  chk("e-time", !!state.time, "Please select an available time.", "slots");
+  chk("e-name", v.name.length >= 2, "Please enter your full name.", "f-name");
+  chk("e-email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email), "Please enter a valid email address.", "f-email");
+  chk("e-phone", v.phone.replace(/\D/g,"").length >= 7, "Please enter a valid WhatsApp or phone number.", "f-phone");
+  chk("e-agree", v.agree, "Please confirm that you understand the booking and payment process.", "f-agree");
+  if(!ok){ const t = document.getElementById(first); if(t){ (t.focus ? t.focus() : null); t.scrollIntoView({block:"center"}); } return; }
+  showConfirmation(v);
+});
+
+function showConfirmation(v){
+  const ref = "SWKW-" + Math.random().toString(36).slice(2,7).toUpperCase();
+  const svc = serviceName(v.service);
+  const when = fmtDate(state.date) + ", " + fmtTime(state.time);
+  const msg = "Hello Kayla, I would like to request an appointment with See With Kayla Webb.\n\n" +
+    "Reference: " + ref + "\nService: " + svc + "\nDate: " + fmtDate(state.date) + "\nTime: " + fmtTime(state.time) + " (" + SITE.timezoneNote.replace(/^Times are shown in /,"").replace(/\.$/,"") + ")\n" +
+    "Name: " + v.name + "\nEmail: " + v.email + "\nWhatsApp/Phone: " + v.phone + "\nNotes: " + (v.notes || "None") + "\n\n" +
+    "Please send me the payment instructions. I understand my appointment is not confirmed until payment has been received and verified.";
+  const pay = PAYMENT_METHODS.map(p => {
+    const actions = p.href
+      ? '<a class="btn btn-line btn-sm" href="'+esc(p.href)+'" target="_blank" rel="noopener">Open ' + esc(p.name) + '</a>'
+      : '';
+    return '<div class="pay-row"><div style="min-width:0"><b>' + esc(p.name) + '</b><span class="id">' + esc(p.display) + '</span></div>' +
+      '<div class="pay-actions">' + actions + '<button type="button" class="btn btn-line btn-sm" data-copy="' + esc(p.copy || p.display) + '">Copy</button></div></div>';
+  }).join("");
+  const c = $("#confirm");
+  c.innerHTML =
+    '<span class="pill pill-pending">Pending payment</span>' +
+    '<h2 style="margin:14px 0 8px">Your appointment request is ready to send</h2>' +
+    '<p>Thank you, ' + esc(v.name.split(" ")[0]) + '. Your reference is <strong>' + ref + '</strong>. <strong>One more step:</strong> send this request to Kayla so she can reply with payment instructions.</p>' +
+    '<div class="btn-row" style="margin:6px 0 10px"><a class="btn btn-gold" href="' + waLink(msg) + '" target="_blank" rel="noopener">Send request on WhatsApp</a>' +
+    '<a class="btn btn-line" href="' + mailLink("Appointment request " + ref, msg) + '">Send by email</a>' +
+    '<button type="button" class="btn btn-line" data-copy="' + esc(msg).replace(/\n/g,"&#10;") + '">Copy request</button></div>' +
+    '<div class="copied" aria-live="polite" id="copyNote"></div>' +
+    '<ol class="steps" aria-label="Booking status"><li><span class="pill pill-off">1 Request prepared</span></li><li><span class="pill pill-pending">2 Pending payment</span></li><li><span class="pill pill-off">3 Payment verified</span></li><li><span class="pill pill-off">4 Confirmed</span></li></ol>' +
+    '<dl class="summary"><dt>Service</dt><dd>' + esc(svc) + '</dd><dt>Date and time</dt><dd>' + esc(when) + '</dd><dt>Name</dt><dd>' + esc(v.name) + '</dd><dt>Email</dt><dd>' + esc(v.email) + '</dd><dt>WhatsApp or phone</dt><dd>' + esc(v.phone) + '</dd><dt>Notes</dt><dd>' + esc(v.notes || "None") + '</dd></dl>' +
+    '<div class="notice"><strong>Your appointment request is not confirmed until payment has been received and verified. Payment instructions will be sent to you through WhatsApp and email.</strong></div>' +
+    '<h3 style="margin:26px 0 4px">Payment instructions</h3>' +
+    '<p class="hint">Payment is made separately, outside this website. Include your reference <strong>' + ref + '</strong> in the payment note where possible. Your booking stays pending until Kayla has verified your payment.</p>' +
+    '<div class="pay">' + pay + '</div>' +
+    '<div class="btn-row" style="margin-top:24px"><button type="button" class="btn btn-line" id="newBooking">Make another request</button></div>';
+  $("#bookForm").hidden = true; c.hidden = false;
+  c.scrollIntoView({behavior:"smooth", block:"start"});
+  $("#newBooking").addEventListener("click", () => {
+    state.date = ""; state.time = ""; state.service = ""; $("#bookForm").reset(); initBookView(); window.scrollTo(0,0);
+  });
+}
+
+/* ---------- contact form ---------- */
+$("#contactForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = {name:$("#c-name").value.trim(), email:$("#c-email").value.trim(), subject:$("#c-subject").value.trim(), message:$("#c-message").value.trim()};
+  let ok = true;
+  ok = setErr("ce-name", v.name ? "" : "Please enter your name.") && ok;
+  ok = setErr("ce-email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email) ? "" : "Please enter a valid email address.") && ok;
+  ok = setErr("ce-subject", v.subject ? "" : "Please enter a subject.") && ok;
+  ok = setErr("ce-message", v.message ? "" : "Please enter a message.") && ok;
+  if(!ok) return;
+  const msg = "Subject: " + v.subject + "\n\n" + v.message + "\n\nFrom: " + v.name + " (" + v.email + ")";
+  const r = $("#contactResult");
+  r.innerHTML = '<strong>Your message is ready to send.</strong><p class="hint" style="margin:.3rem 0 0">It has not been sent yet. Choose how to send it:</p><pre>' + esc(msg) + '</pre>' +
+    '<div class="btn-row"><a class="btn btn-gold btn-sm" href="' + waLink(msg) + '" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn btn-line btn-sm" href="' + mailLink(v.subject, msg) + '">Send by email</a><button type="button" class="btn btn-line btn-sm" data-copy="' + esc(msg).replace(/\n/g,"&#10;") + '">Copy message</button></div><div class="copied" aria-live="polite"></div>';
+  r.hidden = false; r.scrollIntoView({behavior:"smooth", block:"nearest"});
+});
+
+/* ---------- copy buttons ---------- */
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-copy]"); if(!b) return;
+  const text = b.getAttribute("data-copy");
+  const note = b.closest(".confirm, .result, .pay-row, .contact-list") ? (b.closest(".confirm, .result")||document).querySelector(".copied") : null;
+  try{
+    await navigator.clipboard.writeText(text);
+    const old = b.textContent; b.textContent = "Copied"; setTimeout(()=>{ b.textContent = old; }, 1600);
+    if(note) note.textContent = "Copied to clipboard.";
+  }catch(err){
+    if(note) note.textContent = "Copy is not available here. Select the text and copy it manually.";
+    else { const old = b.textContent; b.textContent = "Select and copy"; setTimeout(()=>{ b.textContent = old; }, 2200); }
+  }
+});
+
+$("#skipLink").addEventListener("click", e => { e.preventDefault(); $("#main").focus(); });
+/* ---------- init ---------- */
+$("#yr").textContent = new Date().getFullYear();
+stars($("#heroStars"), 1200, 700, 90, 42);
+$$("[data-stars]").forEach((s,i) => { s.setAttribute("viewBox","0 0 1200 300"); s.setAttribute("preserveAspectRatio","xMidYMid slice"); stars(s, 1200, 300, 45, 7 + i*13); });
+$$("[data-phases]").forEach(phases);
+renderServices(); renderPhoto();
+route();
+</script>
+
+</body>
+</html>
